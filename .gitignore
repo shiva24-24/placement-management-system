@@ -1,0 +1,19 @@
+
+# Python virtual environment
+myenv/
+venv/
+__pycache__/
+*.pyc
+
+# Environment variables and secrets
+.env
+
+# React dependencies and build
+node_modules/
+dist/
+
+# IDE files
+.vscode/
+
+# Python test/cache
+.pytest_cache/
